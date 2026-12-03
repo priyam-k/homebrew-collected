@@ -4,8 +4,8 @@
 class CollectedCli < Formula
   desc "Command-line client for collected, the self-hosted student dashboard"
   homepage "https://collected.priyamkabra.com"
-  url "https://registry.npmjs.org/collected-cli/-/collected-cli-1.7.2.tgz"
-  sha256 "b7fe6a656740b0618bdbf0c978a5996d296503e7c1b9b1eedf4acc6c21fd7471"
+  url "https://registry.npmjs.org/collected-cli/-/collected-cli-1.7.3.tgz"
+  sha256 "8c49a45e620e9cca7ddf02bf19bf1d5edf35d1a674d2422d8899ed2a2979e103"
   license "AGPL-3.0-only"
 
   depends_on "node"
